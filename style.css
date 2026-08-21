@@ -1,0 +1,448 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* ================= CORES ================= */
+
+:root{
+    --verde:#2E5D34;
+    --terracota:#B65A3A;
+    --bege:#F4E6C8;
+    --marrom:#6D4C41;
+    --dourado:#D8A13B;
+    --branco:#FFFFFF;
+}
+
+
+/* ================= GERAL ================= */
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:var(--bege);
+    color:var(--marrom);
+    line-height:1.6;
+}
+
+
+/* ================= HEADER ================= */
+
+header{
+    background:var(--verde);
+    color:white;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:20px 40px;
+
+    flex-wrap:wrap;
+}
+
+.logo img{
+    width:90px;
+    height:auto;
+}
+
+.titulo{
+    text-align:center;
+    flex:1;
+    padding:0 20px;
+}
+
+.titulo h1{
+    font-size:2.8rem;
+}
+
+.titulo p{
+    margin-top:5px;
+    font-size:1.1rem;
+}
+
+nav ul{
+    display:flex;
+    gap:20px;
+    list-style:none;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+
+    transition:.3s;
+}
+
+nav a:hover{
+    color:var(--dourado);
+}
+
+
+/* ================= BANNER ================= */
+
+.banner{
+    text-align:center;
+    padding:80px 20px;
+}
+
+.texto-banner{
+    max-width:900px;
+    margin:auto;
+}
+
+.banner h2{
+    font-size:2.4rem;
+    margin-bottom:20px;
+}
+
+.banner p{
+    font-size:1.15rem;
+}
+
+
+/* ================= BOTÃO ================= */
+
+.botao{
+    display:inline-block;
+
+    margin-top:30px;
+
+    background:var(--terracota);
+    color:white;
+
+    padding:14px 30px;
+
+    text-decoration:none;
+    border-radius:12px;
+
+    font-weight:bold;
+
+    transition:.3s;
+}
+
+.botao:hover{
+    background:var(--marrom);
+    transform:translateY(-2px);
+}
+
+
+/* ================= CONTEÚDO ================= */
+
+/* 
+   Cartão branco usado nas páginas
+   Sobre, Comunidades e Saberes etc.
+*/
+
+.conteudo{
+    background:var(--branco);
+
+    width:90%;
+    max-width:1000px;
+
+    margin:50px auto;
+
+    padding:45px;
+
+    border-radius:18px;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.10);
+
+    color:var(--marrom);
+}
+
+
+/* Títulos dentro do conteúdo */
+
+.conteudo h2{
+    color:var(--verde);
+
+    font-size:2rem;
+
+    margin-bottom:20px;
+    margin-top:35px;
+}
+
+.conteudo h2:first-child{
+    margin-top:0;
+}
+
+
+/* Parágrafos */
+
+.conteudo p{
+    font-size:1.05rem;
+
+    line-height:1.8;
+
+    margin-bottom:20px;
+}
+
+
+/* Listas */
+
+.conteudo ul{
+    padding-left:25px;
+
+    margin-bottom:25px;
+}
+
+.conteudo li{
+    margin-bottom:12px;
+
+    line-height:1.7;
+}
+
+
+/* Texto em destaque */
+
+.conteudo strong{
+    color:var(--terracota);
+}
+
+
+/* ================= CATEGORIAS ================= */
+
+#categorias{
+    padding:70px 20px;
+}
+
+#categorias h2{
+    text-align:center;
+
+    font-size:2.2rem;
+
+    margin-bottom:40px;
+
+    color:var(--verde);
+}
+
+
+/* ================= CARDS ================= */
+
+.cards{
+    display:flex;
+
+    justify-content:center;
+    align-items:stretch;
+
+    flex-wrap:wrap;
+
+    gap:30px;
+}
+
+.card{
+    background:var(--branco);
+
+    width:250px;
+
+    padding:30px;
+
+    border-radius:18px;
+
+    text-align:center;
+
+    text-decoration:none;
+
+    color:var(--marrom);
+
+    box-shadow:0 5px 12px rgba(0,0,0,.12);
+
+    transition:.3s;
+
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+
+    box-shadow:0 8px 18px rgba(0,0,0,.16);
+}
+
+.card span{
+    font-size:3.5rem;
+
+    margin-bottom:5px;
+}
+
+.card h3{
+    color:var(--verde);
+
+    margin:15px 0;
+}
+
+.card p{
+    font-size:.95rem;
+
+    line-height:1.6;
+}
+
+
+/* ================= CARDS DENTRO DO CONTEÚDO ================= */
+
+/*
+   Ajuda especialmente a página
+   "Comunidades e Saberes".
+*/
+
+.conteudo .cards{
+    margin-top:35px;
+}
+
+.conteudo .card{
+    width:280px;
+}
+
+
+/* ================= RODAPÉ ================= */
+
+footer{
+    background:var(--verde);
+
+    color:white;
+
+    text-align:center;
+
+    padding:25px;
+
+    margin-top:60px;
+}
+
+footer p{
+    margin:5px 0;
+}
+
+
+/* ================= RESPONSIVO ================= */
+
+@media(max-width:768px){
+
+    /* HEADER */
+
+    header{
+        flex-direction:column;
+
+        text-align:center;
+
+        padding:20px;
+    }
+
+    .logo{
+        margin-bottom:15px;
+    }
+
+    .logo img{
+        width:75px;
+    }
+
+    .titulo{
+        margin-bottom:15px;
+
+        padding:0;
+    }
+
+    .titulo h1{
+        font-size:2.1rem;
+    }
+
+    .titulo p{
+        font-size:1rem;
+    }
+
+
+    /* MENU */
+
+    nav ul{
+        margin-top:10px;
+
+        flex-direction:column;
+
+        gap:10px;
+
+        align-items:center;
+    }
+
+
+    /* BANNER */
+
+    .banner{
+        padding:55px 20px;
+    }
+
+    .banner h2{
+        font-size:2rem;
+    }
+
+    .banner p{
+        font-size:1rem;
+    }
+
+
+    /* CONTEÚDO */
+
+    .conteudo{
+        width:90%;
+
+        margin:30px auto;
+
+        padding:28px 22px;
+
+        border-radius:16px;
+    }
+
+    .conteudo h2{
+        font-size:1.7rem;
+
+        line-height:1.3;
+    }
+
+    .conteudo p{
+        font-size:1rem;
+
+        line-height:1.7;
+    }
+
+
+    /* CARDS */
+
+    .cards{
+        gap:20px;
+    }
+
+    .card{
+        width:100%;
+
+        max-width:340px;
+    }
+
+    .conteudo .card{
+        width:100%;
+        max-width:340px;
+    }
+
+
+    /* CATEGORIAS */
+
+    #categorias{
+        padding:50px 20px;
+    }
+
+    #categorias h2{
+        font-size:1.9rem;
+    }
+
+
+    /* RODAPÉ */
+
+    footer{
+        padding:25px 20px;
+    }
+
+}
